@@ -203,7 +203,7 @@ public class MtpService extends Service {
             final MtpServer server =
                     new MtpServer(database, fd, mPtpMode,
                             new OnServerTerminated(), Build.MANUFACTURER,
-                            Build.MODEL, "1.0");
+                            "Fairphone 4 5G", "1.0");
             database.setServer(server);
             sServerHolder = new ServerHolder(server, database);
 
